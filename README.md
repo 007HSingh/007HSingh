@@ -7,27 +7,21 @@
 <details>
 <summary>Click to expand</summary>
 
-### How it started:
+### How it started
 
-As a kid I was always fascinated by how applications worked: Tux Paint, Subway Surfers (I had no idea it was running on an emulator).
-Always knew I'd take CS in college.
+As a kid I was fascinated by how applications worked: Tux Paint, Subway Surfers (I had no idea it was running on an emulator). I always knew I'd study CS.
 
-Tried to dual boot. Corrupted my boot partition. Took it as a sign, installed Ubuntu, and never looked back.
-Did some distro hopping, eventually landed on NixOS for its declarative nature and haven't left since.
-Went down the ricing rabbit hole somewhere in there and picked up Lua along the way.
-Learned Python building small interactive programs. Nothing serious, just enough to get hooked.
+My first dual-boot attempt corrupted my boot partition. I took it as a sign, installed Ubuntu, and never looked back. After some distro hopping I landed on NixOS for its declarative approach, and I've stayed. Somewhere in there I went down the ricing rabbit hole, and I learned Python by building small interactive programs, just enough to get hooked.
 
-Then came CS50. That's what got me into CS fundamentals and the kind of low-level control C gives you.
-Built a simple custom shell for the final project. Something clicked after that.
+Then came CS50, which got me into CS fundamentals and the low-level control of C. My final project was a simple custom shell, and something clicked.
 
-### What I'm doing now:
+### What I'm doing now
 
-CS student at IIIT Kalyani. Currently working towards building full-stack Android apps, Jetpack Compose on the frontend and Spring Boot on the back.
+I'm a CS student at IIIT Kalyani. I build full-stack Android apps with Jetpack Compose and Spring Boot, and I contribute to [HoldMeToIt](https://github.com/lrfs-devs/holdmetoit), a Next.js platform for study accountability.
 
-Also trying to sharpen the mathematical side of things to go deeper into the theoretical parts of CS.
-Getting more serious about Nix and looking to make some actual contributions to the ecosystem.
+I'm learning Rust and sharpening my math to go deeper into the theoretical side of CS. I'm also getting more serious about Nix and want to make real contributions to the ecosystem.
 
-Outside of that: chess on Chess.com, and whatever book caught my eye, either something whose cover looked interesting or one of the usual famous ones.
+Outside of code: chess on Chess.com, and whatever book catches my eye, either a cover that looks interesting or one of the famous classics.
 
 </details>
 
@@ -38,21 +32,42 @@ Outside of that: chess on Chess.com, and whatever book caught my eye, either som
 
 ### I know:
 
+#### 🧠 Languages
+
 ![Python](https://img.shields.io/badge/Python-3776AB.svg?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6.svg?style=for-the-badge&logo=typescript&logoColor=white)
+
+#### ⚙️ Backend
+
+![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
+
+#### 🌐 Web Development
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000.svg?style=for-the-badge&logo=nextdotjs&logoColor=white)
+
+#### 📱 Android App Development
+
+![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4.svg?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+
+#### 🖥️ Systems & Infrastructure
+
 ![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![Nix](https://img.shields.io/badge/Nix-5277C3.svg?style=for-the-badge&logo=NixOS&logoColor=white)
 
 ### I'm learning:
 
-![Lua](https://img.shields.io/badge/Lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4.svg?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
 
 ### I want to learn:
 
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin%20Multiplatform-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Elixir](https://img.shields.io/badge/Elixir-%234B275F.svg?style=for-the-badge&logo=elixir&logoColor=white)
 
@@ -60,21 +75,47 @@ Outside of that: chess on Chess.com, and whatever book caught my eye, either som
 
 ## 📊 Stats
 
+<a href="https://github.com/007HSingh"><img src="https://github-readme-stats.vercel.app/api?username=007HSingh&show_icons=true&include_all_commits=true&count_private=false&theme=github_dark&hide_border=true" alt="GitHub Stats" height="180"/></a>
+<a href="https://github.com/007HSingh"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=007HSingh&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" height="180"/></a>
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=007HSingh&theme=github-dark&hide_border=true)](https://github.com/007HSingh)
+
 [![LeetCode Stats](https://leetcard.jacoblin.cool/6uKK7zcSz6?theme=dark&font=baloo_2)](https://leetcode.com/u/6uKK7zcSz6/)
 
 ![Contribution Snake](https://raw.githubusercontent.com/007HSingh/007HSingh/output/github-contribution-grid-snake-dark.svg)
 
 ## 🔭 Projects
 
-### My work:
+<table>
+<tr>
+<td width="50%" valign="top">
 
-[OCR-App](https://github.com/007HSingh/OCR-App) — Python OCR pipeline using Tesseract and OpenCV
+### ⚡ [HoldMeToIt](https://github.com/lrfs-devs/holdmetoit)
+*Gamified study accountability for Discord communities.* · `Contributor`
 
-[NixOS-Niri](https://github.com/007HSingh/NixOS-Niri) — NixOS configuration with the Niri tiling compositor
+Replaces the spreadsheets and screenshot-checking behind Discord study challenges with an automated engine: team-vs-team scoreboards, individual targets, clock-time logging, and a catch-up pace that rolls missed hours forward. Discord OAuth, plus bots for task tracking and study-log ingestion.
 
-### Collaborations:
+**My contributions:** friend requests and friends-only profiles (behind a feature flag), a hardened feedback-attachment pipeline, Discord role revalidation in auth, CI security scanning (dependencies, secrets, SAST), and challenge image upload with Open Graph embeds.
 
-[surakshaMitra](https://github.com/Harshraj112/surakshaMitra) — Kotlin Android safety app built for the Status Code 2 hackathon
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![discord.js](https://img.shields.io/badge/discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)
+
+[**View repository →**](https://github.com/lrfs-devs/holdmetoit)
+
+</td>
+<td width="50%" valign="top">
+
+### 🚨 [Suraksha Mitra](https://github.com/Harshraj112/surakshaMitra)
+*One tap, or one word, to get help.* · `Team project`
+
+A personal-safety system: panic button, keyword voice trigger, live GPS/GSM location sharing, and a wearable SOS band over Bluetooth. Android app, Node.js backend, Arduino firmware and a companion website. Built for the **Status Code 2** hackathon.
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white) ![Hackathon](https://img.shields.io/badge/Hackathon-F4B400?style=flat-square)
+
+[**View repository →**](https://github.com/Harshraj112/surakshaMitra) · [Live site ↗](https://surakshamitra112.netlify.app/)
+
+</td>
+</tr>
+</table>
 
 ## 📫 Connect
 

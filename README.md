@@ -27,9 +27,6 @@ Outside of code: chess on Chess.com, and whatever book catches my eye, either a 
 
 ## 🧭 Technical Domains
 
-<details>
-<summary>Click to expand</summary>
-
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -129,19 +126,6 @@ Outside of code: chess on Chess.com, and whatever book catches my eye, either a 
   </tr>
 </table>
 
-</details>
-
-## 📊 Stats
-
-<a href="https://github.com/007HSingh"><img src="https://github-readme-stats.vercel.app/api?username=007HSingh&show_icons=true&include_all_commits=true&count_private=false&theme=catppuccin_mocha&hide_border=true" alt="GitHub Stats" height="180"/></a>
-<a href="https://github.com/007HSingh"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=007HSingh&layout=compact&theme=catppuccin_mocha&hide_border=true" alt="Most Used Languages" height="180"/></a>
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=007HSingh&theme=catppuccin-mocha&hide_border=true)](https://github.com/007HSingh)
-
-[![LeetCode Stats](https://leetcard.jacoblin.cool/6uKK7zcSz6?theme=catppuccin-mocha&font=baloo_2)](https://leetcode.com/u/6uKK7zcSz6/)
-
-![Contribution Snake](https://raw.githubusercontent.com/007HSingh/007HSingh/output/github-contribution-grid-snake-dark.svg)
-
 ## 🔭 Projects
 
 <table>
@@ -175,11 +159,35 @@ A personal-safety system: panic button, keyword voice trigger, live GPS/GSM loca
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [OCR-App](https://github.com/007HSingh/OCR-App)
+*Extract text from images, one or many at a time.* · `Solo project`
+
+A Python OCR application built on Tesseract and OpenCV, with a Tkinter GUI and batch processing for multiple images. Supports common image formats and over 100 languages, and ships with a Docker image so it runs without a local Tesseract setup.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Tesseract](https://img.shields.io/badge/Tesseract-OCR-3C873A?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+[**View repository →**](https://github.com/007HSingh/OCR-App)
+
+</td>
+</tr>
 </table>
+
+## 📊 Stats
+
+<a href="https://github.com/007HSingh"><img src="https://github-readme-stats.vercel.app/api?username=007HSingh&show_icons=true&include_all_commits=true&count_private=false&theme=catppuccin_mocha&hide_border=true" alt="GitHub Stats" height="180"/></a>
+<a href="https://github.com/007HSingh"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=007HSingh&layout=compact&theme=catppuccin_mocha&hide_border=true" alt="Most Used Languages" height="180"/></a>
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=007HSingh&theme=catppuccin-mocha&hide_border=true)](https://github.com/007HSingh)
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/6uKK7zcSz6?theme=catppuccin-mocha&font=baloo_2)](https://leetcode.com/u/6uKK7zcSz6/)
+
+![Contribution Snake](https://raw.githubusercontent.com/007HSingh/007HSingh/output/github-contribution-grid-snake-dark.svg)
 
 ## 📫 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harsh-singh-iiitkalyani)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116.svg?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/6uKK7zcSz6/)
 [![Chess.com](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Flastwarch%2Fstats&query=%24.chess_rapid.last.rating&label=Chess.com%20Rapid&style=for-the-badge&color=81b64c&logoColor=white)](https://www.chess.com/member/LastWarch)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:singhharsh25032008@gmail.com)

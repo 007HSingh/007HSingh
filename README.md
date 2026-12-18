@@ -30,57 +30,80 @@ Outside of code: chess on Chess.com, and whatever book catches my eye, either a 
 <details>
 <summary>Click to expand</summary>
 
-### I know:
+<table>
+<tr>
+<td width="50%" valign="top">
 
-#### 🧠 Languages
+### Backend Development
 
-![Python](https://img.shields.io/badge/Python-3776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6.svg?style=for-the-badge&logo=typescript&logoColor=white)
+- Build Spring Boot microservices in Java that talk to each other over REST
+- Model and query data with PostgreSQL and Prisma on HoldMeToIt
+- Work with a Node.js backend on Suraksha Mitra
 
-#### ⚙️ Backend
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
-#### 🌐 Web Development
+### Web Development
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000.svg?style=for-the-badge&logo=nextdotjs&logoColor=white)
+- Contribute to a Next.js and TypeScript codebase on HoldMeToIt
+- Build UIs with Tailwind CSS and Discord integrations with discord.js
+- Handle Discord role revalidation in auth and Open Graph link embeds
 
-#### 📱 Android App Development
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![discord.js](https://img.shields.io/badge/discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)
 
-![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4.svg?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-#### 🖥️ Systems & Infrastructure
+### Android App Development
 
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Nix](https://img.shields.io/badge/Nix-5277C3.svg?style=for-the-badge&logo=NixOS&logoColor=white)
+- Build full-stack Android apps with Jetpack Compose on the frontend and Spring Boot behind it
+- Structure navigation with NavHostController and enum-based screen routes
+- Worked on the Kotlin Android app for Suraksha Mitra at the Status Code 2 hackathon
 
-### I'm learning:
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 
-![Rust](https://img.shields.io/badge/Rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
-### I want to learn:
+### Systems & Infrastructure
 
-![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin%20Multiplatform-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![Elixir](https://img.shields.io/badge/Elixir-%234B275F.svg?style=for-the-badge&logo=elixir&logoColor=white)
+- Write low-level C, including a custom shell as my CS50 final project
+- Run a declarative NixOS setup and want to contribute to the Nix ecosystem
+- Package apps with Docker, automate with GitHub Actions, and work with Arduino firmware on Suraksha Mitra
+
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Nix](https://img.shields.io/badge/Nix-5277C3?style=flat-square&logo=nixos&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### Python & Computer Vision
+
+- Built OCR-App, an OCR pipeline using Tesseract and OpenCV
+- Wrote a Tkinter GUI with batch processing for multiple images
+- Containerised it with Docker so it runs without a local Tesseract setup
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+
+</td>
+</tr>
+</table>
 
 </details>
 
 ## 📊 Stats
 
-<a href="https://github.com/007HSingh"><img src="https://github-readme-stats.vercel.app/api?username=007HSingh&show_icons=true&include_all_commits=true&count_private=false&theme=github_dark&hide_border=true" alt="GitHub Stats" height="180"/></a>
-<a href="https://github.com/007HSingh"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=007HSingh&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" height="180"/></a>
+<a href="https://github.com/007HSingh"><img src="https://github-readme-stats.vercel.app/api?username=007HSingh&show_icons=true&include_all_commits=true&count_private=false&theme=catppuccin_mocha&hide_border=true" alt="GitHub Stats" height="180"/></a>
+<a href="https://github.com/007HSingh"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=007HSingh&layout=compact&theme=catppuccin_mocha&hide_border=true" alt="Most Used Languages" height="180"/></a>
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=007HSingh&theme=github-dark&hide_border=true)](https://github.com/007HSingh)
+[![GitHub Streak](https://streak-stats.demolab.com?user=007HSingh&theme=catppuccin-mocha&hide_border=true)](https://github.com/007HSingh)
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/6uKK7zcSz6?theme=dark&font=baloo_2)](https://leetcode.com/u/6uKK7zcSz6/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/6uKK7zcSz6?theme=catppuccin-mocha&font=baloo_2)](https://leetcode.com/u/6uKK7zcSz6/)
 
 ![Contribution Snake](https://raw.githubusercontent.com/007HSingh/007HSingh/output/github-contribution-grid-snake-dark.svg)
 
@@ -90,7 +113,7 @@ Outside of code: chess on Chess.com, and whatever book catches my eye, either a 
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ [HoldMeToIt](https://github.com/lrfs-devs/holdmetoit)
+### [HoldMeToIt](https://github.com/lrfs-devs/holdmetoit)
 *Gamified study accountability for Discord communities.* · `Contributor`
 
 Replaces the spreadsheets and screenshot-checking behind Discord study challenges with an automated engine: team-vs-team scoreboards, individual targets, clock-time logging, and a catch-up pace that rolls missed hours forward. Discord OAuth, plus bots for task tracking and study-log ingestion.
@@ -99,12 +122,12 @@ Replaces the spreadsheets and screenshot-checking behind Discord study challenge
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![discord.js](https://img.shields.io/badge/discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)
 
-[**View repository →**](https://github.com/lrfs-devs/holdmetoit)
+[**View repository →**](https://github.com/lrfs-devs/holdmetoit) · [Live site ↗](https://holdmetoit.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
 
-### 🚨 [Suraksha Mitra](https://github.com/Harshraj112/surakshaMitra)
+### [Suraksha Mitra](https://github.com/Harshraj112/surakshaMitra)
 *One tap, or one word, to get help.* · `Team project`
 
 A personal-safety system: panic button, keyword voice trigger, live GPS/GSM location sharing, and a wearable SOS band over Bluetooth. Android app, Node.js backend, Arduino firmware and a companion website. Built for the **Status Code 2** hackathon.

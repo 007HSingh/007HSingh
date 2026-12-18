@@ -31,67 +31,102 @@ Outside of code: chess on Chess.com, and whatever book catches my eye, either a 
 <summary>Click to expand</summary>
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### Backend Development
-
-- Build Spring Boot microservices in Java that talk to each other over REST
-- Model and query data with PostgreSQL and Prisma on HoldMeToIt
-- Work with a Node.js backend on Suraksha Mitra
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### Web Development
-
-- Contribute to a Next.js and TypeScript codebase on HoldMeToIt
-- Build UIs with Tailwind CSS and Discord integrations with discord.js
-- Handle Discord role revalidation in auth and Open Graph link embeds
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![discord.js](https://img.shields.io/badge/discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Android App Development
-
-- Build full-stack Android apps with Jetpack Compose on the frontend and Spring Boot behind it
-- Structure navigation with NavHostController and enum-based screen routes
-- Worked on the Kotlin Android app for Suraksha Mitra at the Status Code 2 hackathon
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### Systems & Infrastructure
-
-- Write low-level C, including a custom shell as my CS50 final project
-- Run a declarative NixOS setup and want to contribute to the Nix ecosystem
-- Package apps with Docker, automate with GitHub Actions, and work with Arduino firmware on Suraksha Mitra
-
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Nix](https://img.shields.io/badge/Nix-5277C3?style=flat-square&logo=nixos&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### Python & Computer Vision
-
-- Built OCR-App, an OCR pipeline using Tesseract and OpenCV
-- Wrote a Tkinter GUI with batch processing for multiple images
-- Containerised it with Docker so it runs without a local Tesseract setup
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☕ Backend Development</h3>
+      <p>
+        Service-oriented backend systems, relational data modeling, and REST-based communication between services.
+      </p>
+      <ul>
+        <li><strong>Microservices:</strong> Spring Boot services in Java communicating with each other over REST</li>
+        <li><strong>Relational Data:</strong> PostgreSQL schema design and type-safe querying with Prisma ORM</li>
+        <li><strong>Server-Side Runtime:</strong> Node.js backend services and event-driven request handling</li>
+        <li><strong>API Integration:</strong> Connecting mobile and web clients to backend APIs and third-party platforms</li>
+      </ul>
+      <p>
+        <img src="https://skillicons.dev/icons?i=java,spring,nodejs,postgresql,prisma&theme=dark" alt="Java, Spring Boot, Node.js, PostgreSQL, Prisma" height="38"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 Web Development</h3>
+      <p>
+        Type-safe, component-driven web applications with modern tooling and real-time community integrations.
+      </p>
+      <ul>
+        <li><strong>Full-Stack Frameworks:</strong> Next.js applications written in TypeScript on a production codebase</li>
+        <li><strong>UI Engineering:</strong> Responsive, utility-first interfaces built with Tailwind CSS</li>
+        <li><strong>Bot &amp; Platform Integration:</strong> Discord bots and OAuth flows using discord.js</li>
+        <li><strong>Auth &amp; Sharing:</strong> Discord role revalidation in authentication and Open Graph link embeds</li>
+      </ul>
+      <p>
+        <img src="https://skillicons.dev/icons?i=js,ts,nextjs,tailwind,discord&theme=dark" alt="JavaScript, TypeScript, Next.js, Tailwind CSS, Discord" height="38"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📱 Android App Development</h3>
+      <p>
+        Native Android applications with declarative UI, structured navigation, and a Spring Boot backend.
+      </p>
+      <ul>
+        <li><strong>Declarative UI:</strong> Modern Android interfaces built with Kotlin and Jetpack Compose</li>
+        <li><strong>Navigation:</strong> Screen routing with NavHostController and enum-based routes</li>
+        <li><strong>Full-Stack Mobile:</strong> Android frontends backed by Spring Boot REST services</li>
+        <li><strong>Hackathon Delivery:</strong> Kotlin app development under time constraints at Status Code 2</li>
+      </ul>
+      <p>
+        <img src="https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark" alt="Kotlin, Android Studio" height="38"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ Systems &amp; Embedded Programming</h3>
+      <p>
+        Low-level programming, declarative operating system configuration, and hardware-facing firmware.
+      </p>
+      <ul>
+        <li><strong>Low-Level C:</strong> Systems programming in C, including a custom shell built as the CS50 final project</li>
+        <li><strong>Declarative Systems:</strong> Reproducible NixOS configuration, with a goal of contributing to the Nix ecosystem</li>
+        <li><strong>Linux Environment:</strong> Daily Linux administration, shell workflows, and desktop customization</li>
+        <li><strong>Embedded Firmware:</strong> Arduino firmware for a Bluetooth wearable SOS band on Suraksha Mitra</li>
+      </ul>
+      <p>
+        <img src="https://skillicons.dev/icons?i=c,nix,linux,arduino&theme=dark" alt="C, Nix, Linux, Arduino" height="38"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚀 DevOps &amp; Automation</h3>
+      <p>
+        Tooling that makes software reproducible to ship, test, and secure.
+      </p>
+      <ul>
+        <li><strong>Containerization:</strong> Docker images that run without any local dependency setup</li>
+        <li><strong>CI/CD Automation:</strong> GitHub Actions workflows for validation and build pipelines</li>
+        <li><strong>Security Scanning:</strong> Automated dependency, secret, and SAST checks in CI</li>
+        <li><strong>Version Control:</strong> Git-based collaboration, pull requests, and open-source contribution</li>
+      </ul>
+      <p>
+        <img src="https://skillicons.dev/icons?i=docker,githubactions,git&theme=dark" alt="Docker, GitHub Actions, Git" height="38"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 Python &amp; Computer Vision</h3>
+      <p>
+        Image processing and document intelligence pipelines with desktop tooling.
+      </p>
+      <ul>
+        <li><strong>Document Intelligence:</strong> Optical Character Recognition (OCR) pipelines using Tesseract</li>
+        <li><strong>Image Processing:</strong> Preprocessing and text extraction with OpenCV</li>
+        <li><strong>Desktop Interfaces:</strong> Tkinter GUI supporting batch processing of multiple images</li>
+        <li><strong>Portable Packaging:</strong> Containerised with Docker so it runs without a local Tesseract install</li>
+      </ul>
+      <p>
+        <img src="https://skillicons.dev/icons?i=python,opencv,docker&theme=dark" alt="Python, OpenCV, Docker" height="38"/>
+      </p>
+    </td>
+  </tr>
 </table>
 
 </details>
@@ -118,11 +153,11 @@ Outside of code: chess on Chess.com, and whatever book catches my eye, either a 
 
 Replaces the spreadsheets and screenshot-checking behind Discord study challenges with an automated engine: team-vs-team scoreboards, individual targets, clock-time logging, and a catch-up pace that rolls missed hours forward. Discord OAuth, plus bots for task tracking and study-log ingestion.
 
-**My contributions:** friend requests and friends-only profiles (behind a feature flag), a hardened feedback-attachment pipeline, Discord role revalidation in auth, CI security scanning (dependencies, secrets, SAST), and challenge image upload with Open Graph embeds.
-
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![discord.js](https://img.shields.io/badge/discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)
 
-[**View repository →**](https://github.com/lrfs-devs/holdmetoit) · [Live site ↗](https://holdmetoit.vercel.app/)
+[**View repository →**](https://github.com/lrfs-devs/holdmetoit)
+
+[Live site ↗](https://holdmetoit.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
@@ -134,7 +169,9 @@ A personal-safety system: panic button, keyword voice trigger, live GPS/GSM loca
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white) ![Hackathon](https://img.shields.io/badge/Hackathon-F4B400?style=flat-square)
 
-[**View repository →**](https://github.com/Harshraj112/surakshaMitra) · [Live site ↗](https://surakshamitra112.netlify.app/)
+[**View repository →**](https://github.com/Harshraj112/surakshaMitra)
+
+[Live site ↗](https://surakshamitra112.netlify.app/)
 
 </td>
 </tr>

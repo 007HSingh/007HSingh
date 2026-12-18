@@ -25,7 +25,7 @@ Outside of code: chess on Chess.com, and whatever book catches my eye, either a 
 
 </details>
 
-## 💻 Languages & Tools
+## 🧭 Technical Domains
 
 <details>
 <summary>Click to expand</summary>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 190" width="800" height="190" role="img" aria-label="Arise. Sung Jinwoo, Solo Leveling">
+  <title>"Arise." — Sung Jinwoo, Solo Leveling</title>
+  <style>
+    .word { font: italic 700 72px Georgia, 'Times New Roman', serif; letter-spacing: 6px; }
+    .by { font: 16px 'JetBrains Mono', 'Fira Code', Consolas, monospace; fill: #a6adc8; letter-spacing: 2px; }
+    .rise { animation: rise 6s cubic-bezier(.2,.8,.2,1) infinite; }
+    .aura { animation: aura 3s ease-in-out infinite; }
+    .line { transform-origin: 400px 128px; animation: line 6s ease-out infinite; }
+    .by { animation: by 6s ease-out infinite; }
+    .p { fill: #cba6f7; opacity: 0; animation: float 4s ease-in infinite; }
+    @keyframes rise { 0% { opacity: 0; transform: translateY(34px); } 22%, 88% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; transform: translateY(0); } }
+    @keyframes aura { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+    @keyframes line { 0%, 8% { transform: scaleX(0); opacity: 0; } 30%, 88% { transform: scaleX(1); opacity: 1; } 100% { transform: scaleX(1); opacity: 0; } }
+    @keyframes by { 0%, 25% { opacity: 0; } 40%, 88% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes float { 0% { opacity: 0; transform: translateY(0); } 25% { opacity: .9; } 100% { opacity: 0; transform: translateY(-110px); } }
+    @media (prefers-reduced-motion: reduce) { .rise, .aura, .line, .by { animation: none; } .p { display: none; } }
+  </style>
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cdd6f4"/><stop offset=".55" stop-color="#cba6f7"/><stop offset="1" stop-color="#89b4fa"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" x2="1">
+      <stop offset="0" stop-color="#cba6f7" stop-opacity="0"/><stop offset=".5" stop-color="#cba6f7"/><stop offset="1" stop-color="#89b4fa" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop offset="0" stop-color="#7f5fc4" stop-opacity=".55"/><stop offset="1" stop-color="#7f5fc4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-80%" width="200%" height="260%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect width="800" height="190" rx="14" fill="#1e1e2e"/>
+  <ellipse class="aura" cx="400" cy="120" rx="250" ry="70" fill="url(#shadow)"/>
+  <g>
+    <circle class="p" cx="250" cy="160" r="2.5"/>
+    <circle class="p" cx="305" cy="172" r="1.5" style="animation-delay:1.3s"/>
+    <circle class="p" cx="355" cy="165" r="2" style="animation-delay:2.6s"/>
+    <circle class="p" cx="440" cy="174" r="1.5" style="animation-delay:.6s"/>
+    <circle class="p" cx="495" cy="162" r="2.5" style="animation-delay:2s"/>
+    <circle class="p" cx="555" cy="170" r="2" style="animation-delay:3.2s"/>
+  </g>
+  <g class="rise">
+    <text class="word aura" x="400" y="105" text-anchor="middle" fill="#cba6f7" filter="url(#glow)">ARISE.</text>
+    <text class="word" x="400" y="105" text-anchor="middle" fill="url(#ink)">ARISE.</text>
+  </g>
+  <rect class="line" x="240" y="127" width="320" height="2" fill="url(#edge)"/>
+  <text class="by" x="400" y="158" text-anchor="middle">— Sung Jinwoo, Solo Leveling</text>
+</svg>

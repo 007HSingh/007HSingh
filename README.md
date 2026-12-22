@@ -2,7 +2,7 @@
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<p align="center"><em>"Arise."</em> — Sung Jinwoo, <em>Solo Leveling</em></p>
+<p align="center"><img src="assets/arise.svg" alt="&quot;Arise.&quot; — Sung Jinwoo, Solo Leveling" width="100%" /></p>
 
 ## 📊 GitHub Stats
 <p align="center">
